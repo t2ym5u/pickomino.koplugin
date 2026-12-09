@@ -8,7 +8,6 @@ return {
     ["Round: %1/%2"] = { fr = "Tour : %1/%2", es = "Ronda: %1/%2", de = "Runde: %1/%2" },
     ["Sum: %1"]      = { fr = "Somme : %1", es = "Suma: %1", de = "Summe: %1" },
     ["Score: %1"]    = { fr = "Score : %1", es = "Puntuación: %1", de = "Punkte: %1" },
-    ["Cannot keep %1 — already set aside or not rolled."] = { fr = "Impossible de garder %1 — déjà mis de côté ou non lancé.", es = "No se puede guardar %1 — ya apartado o no lanzado.", de = "Kann %1 nicht behalten — bereits beiseitegelegt oder nicht gewürfelt." },
     ["Stop"]        = { fr = "Arrêter", es = "Detener", de = "Stopp" },
     ["Game over. Start a new game."]       = { fr = "Partie terminée. Lancez une nouvelle partie.", es = "Fin de la partida. Empieza una nueva partida.", de = "Spiel vorbei. Starte ein neues Spiel." },
     ["Game over! Final score: %1 worms"]   = { fr = "Partie terminée ! Score final : %1 vers", es = "¡Fin de la partida! Puntuación final: %1 gusanos", de = "Spiel vorbei! Endpunktzahl: %1 Würmer" },
